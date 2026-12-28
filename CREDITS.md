@@ -8,6 +8,13 @@
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | MIT | a11y-audit, skill-security-auditor, contract-and-proposal-writer, ux-researcher-designer |
 | Author named in each SKILL.md, where given | MIT | brand-guidelines, capture, content-humanizer, copywriting, gsap-core, gsap-frameworks, gsap-performance, gsap-plugins, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-utils, linkedin-content, marketing-psychology, md-slides, meetings, page-cro, rfp-responder, roast, social-content, weekly-review, write-a-skill |
 | [heydamir/unslop](https://github.com/heydamir/unslop) | CC BY 4.0 | unslop |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache 2.0 | figma, hyperframes-cli, hyperframes-registry, hyperframes, media-use, remotion-to-hyperframes, reverse-any-video, slideshow, style-sampling |
+| [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | MIT | motion-design |
+| [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | MIT | animated-infographic, animation-principles, chart-animation, explainer-video, javascript-animation, lower-thirds, motion-art-direction, remotion-video, repo-launch-video, talking-head-b-roll |
+| [memex-lab/product-launch-video-skill](https://github.com/memex-lab/product-launch-video-skill) | MIT | gemini-tts, product-launch-video |
+| [afnanksalal/product-demo-video-skill](https://github.com/afnanksalal/product-demo-video-skill) | MIT | product-demo-video |
+
+Skills from these last five sources carry their own `LICENSE` file, with copyright notice, in each folder.
 
 ## MIT License
 

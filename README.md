@@ -65,6 +65,29 @@
 | ux-researcher-designer | UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation,... |
 | weekly-review | Use when someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get... |
 | write-a-skill | Create new agent skills with proper structure, progressive disclosure, and bundled resources. |
+| animated-infographic | This skill should be used when the user asks to "make an animated infographic", "create an infographic... |
+| animation-principles | This skill should be used when the user asks to "make this animation feel natural", "fix motion that feels... |
+| chart-animation | This skill should be used when the user asks to "make a bar chart race", "turn a CSV into a video", "make a... |
+| explainer-video | This skill should be used when the user asks to "make an explainer video", "a 30-second explainer" (any... |
+| figma | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as... |
+| gemini-tts | Generate speech from text using Google Gemini TTS. |
+| hyperframes | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including... |
+| hyperframes-cli | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read... |
+| hyperframes-registry | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays,... |
+| javascript-animation | This skill should be used when the user asks to "draw every frame in JavaScript", "make an animation with no... |
+| lower-thirds | Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders,... |
+| media-use | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar... |
+| motion-art-direction | This skill should be used when the user asks to "direct a motion graphics video", "do creative/art direction... |
+| motion-design | Applies motion design principles to create emotionally-driven, technically sound animations and transitions. |
+| product-demo-video | Create polished product walkthroughs, launch films, and pitch videos from a real application, website,... |
+| product-launch-video | Design and build spectacular, high-impact product launch videos using Remotion (React). |
+| remotion-to-hyperframes | Bring existing video code or footage into HyperFrames and verify it frame by frame against the original -... |
+| remotion-video | This skill should be used when the user asks to "make a video with Remotion", "create a... |
+| repo-launch-video | Make a short launch or release video for a software project from its own repository. |
+| reverse-any-video | Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or... |
+| slideshow | Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter... |
+| style-sampling | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science... |
+| talking-head-b-roll | Add b-roll motion graphics to a talking-head video. |
 
 ## Download
 Click the green **Code** button, then **Download ZIP**.
